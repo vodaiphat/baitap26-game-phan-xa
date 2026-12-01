@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đèn kéo quân</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #172033;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            color: yellow;
+            margin-top: 30px;
+        }
+
+        .scene {
+            width: 300px;
+            height: 250px;
+            margin: 100px auto;
+            perspective: 800px;
+        }
+
+        .den {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: xoay 15s linear infinite;
+        }
+
+        .mat {
+            position: absolute;
+            width: 180px;
+            height: 220px;
+            left: 60px;
+            top: 15px;
+            border: 3px solid gold;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+            transition: transform 0.3s;
+        }
+
+        .mat img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .mat:hover {
+            border-color: red;
+        }
+
+        .mat:nth-child(1) {
+            transform: rotateY(0deg) translateZ(180px);
+        }
+
+        .mat:nth-child(2) {
+            transform: rotateY(60deg) translateZ(180px);
+        }
+
+        .mat:nth-child(3) {
+            transform: rotateY(120deg) translateZ(180px);
+        }
+
+        .mat:nth-child(4) {
+            transform: rotateY(180deg) translateZ(180px);
+        }
+
+        .mat:nth-child(5) {
+            transform: rotateY(240deg) translateZ(180px);
+        }
+
+        .mat:nth-child(6) {
+            transform: rotateY(300deg) translateZ(180px);
+        }
+
+        .scene:hover .den {
+            animation-play-state: paused;
+        }
+
+        @keyframes xoay {
+            from {
+                transform: rotateY(0deg);
+            }
+            to {
+                transform: rotateY(360deg);
+            }
+        }
+
+        p {
+            color: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ĐÈN KÉO QUÂN</h1>
+
+    <p>Rê chuột vào hình ảnh để dừng đèn</p>
+
+    <div class="scene">
+        <div class="den">
+
+            <div class="mat">
+                <img src="images/bai17.png">
+            </div>
+
+            <div class="mat">
+                <img src="images/bai18.png">
+            </div>
+
+            <div class="mat">
+                <img src="images/bai19.png">
+            </div>
+
+            <div class="mat">
+                <img src="images/bai20.png">
+            </div>
+
+            <div class="mat">
+                <img src="images/bai21.png">
+            </div>
+
+            <div class="mat">
+                <img src="images/bai22.png">
+            </div>
+
+        </div>
+    </div>
+
+    <a href="index.html" style="color:yellow">
+        Quay về trang chủ
+    </a>
+
+</body>
+</html>
